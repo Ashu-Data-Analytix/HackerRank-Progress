@@ -1,13 +1,13 @@
-### sql HackerRank - Progress
+## HackerRank - Progress (sql)
 
-#### Problem Statement
+### 🗄️Problem Statement
 Given an OCCUPATIONS table containing names and professions, generate two result sets:
 
-Part 1: Display all names alphabetically, followed by the first letter of their occupation in parentheses.
+#### Part 1: Display all names alphabetically, followed by the first letter of their occupation in parentheses.
 
 Example: Priya(S)
 
-Part 2: Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.
+#### Part 2: Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.
 
 Required format: There are a total of 2 doctors.
 
