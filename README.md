@@ -4,50 +4,29 @@
 Given an OCCUPATIONS table containing names and professions, generate two result sets:
 
 #### Part 1:  Names with Occupation Initials
-Display all names alphabetically, followed by the first letter of their occupation in parentheses.
-
-Example: Priya(S)
+Display all names alphabetically, followed by the first letter of their occupation in parentheses.<br> Example: Priya(S)
 
 #### Part 2:  Occupation Count
-Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.
-
-Required format: There are a total of 2 doctors.
+Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.<br> Required format: There are a total of 2 doctors.
 
 ## 💻 My SQL Solution
-##### Names with Occupation Initials
 
-SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' ) 
-  FROM Occupations
-  ORDER by Name ASC ;
+#### Names with Occupation Initials
 
-##### Count of Each Occupation
+SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' ) <br> FROM Occupations <br>  ORDER by Name ASC ;
 
-SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.')
-  FROM Occupations 
-  GROUP BY Occupation 
-  ORDER BY COUNT(*), Occupation ;
+#### Count of Each Occupation
+
+SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.') <br> FROM Occupations  <br> GROUP BY Occupation <br>  ORDER BY COUNT(*), Occupation ;
 
 
-### SQL Concepts & Functions Used :-
-SELECT – Retrieve data.
-CONCAT() – Combine strings.
-LEFT() – Extract the first character.
-LOWER() – Convert text to lowercase.
-COUNT() – Count records.
-GROUP BY – Group occupations.
-ORDER BY – Sort results.
+SQL Concepts & Functions Used :- <br> SELECT – Retrieve data. <br> CONCAT() – Combine strings. <br> LEFT() – Extract the first character. <br> LOWER() – Convert text to lowercase. <br> COUNT() – Count records. <br> GROUP BY – Group occupations. <br> ORDER BY – Sort results.
 
 ### 📖Explanation
-##### Part 1:
-LEFT() extracts the first letter of the occupation.
-CONCAT() combines the name and occupation initial.
-ORDER BY Name ASC arranges names alphabetically.
 
-##### Part 2:
-COUNT(*) counts people in each occupation.
-GROUP BY Occupation groups similar professions.
-LOWER() converts occupation names to lowercase.
-ORDER BY COUNT(*) ASC, Occupation ASC sorts by count and then alphabetically.
+##### Part 1: <br> LEFT() extracts the first letter of the occupation. <br> CONCAT() combines the name and occupation initial. <br> ORDER BY Name ASC arranges names alphabetically.
+
+##### Part 2: <br> COUNT(*) counts people in each occupation. <br> GROUP BY Occupation groups similar professions. <br> LOWER() converts occupation names to lowercase. <br> ORDER BY COUNT(*) ASC, Occupation ASC sorts by count and then alphabetically.
 
 ## 📊Output
 Aamina(D) 
