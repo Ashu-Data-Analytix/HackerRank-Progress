@@ -13,11 +13,11 @@ Count the number of people in each occupation and display the results in ascendi
 
 #### Names with Occupation Initials
 
-SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' ) <br> FROM Occupations <br>  ORDER by Name ASC ;
+``` SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' ) <br> FROM Occupations <br>  ORDER by Name ASC ; ```
 
 #### Count of Each Occupation
 
-SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.') <br> FROM Occupations  <br> GROUP BY Occupation <br>  ORDER BY COUNT(*), Occupation ;
+``` SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.') <br> FROM Occupations  <br> GROUP BY Occupation <br>  ORDER BY COUNT(*), Occupation ; ```
 
 
 SQL Concepts & Functions Used :- <br> SELECT – Retrieve data. <br> CONCAT() – Combine strings. <br> LEFT() – Extract the first character. <br> LOWER() – Convert text to lowercase. <br> COUNT() – Count records. <br> GROUP BY – Group occupations. <br> ORDER BY – Sort results.
