@@ -3,20 +3,20 @@
 ### #001 Problem Statement 🗄️
 Given an OCCUPATIONS table containing names and professions, generate two result sets:
 
-#### Part 1:  Names with Occupation Initials
+#### Part 1 :  Names with Occupation Initials
 Display all names alphabetically, followed by the first letter of their occupation in parentheses.<br> Example: Priya(S)
 
-#### Part 2:  Occupation Count
+#### Part 2 :  Occupation Count
 Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.<br> Required format: There are a total of 2 doctors.
 
 ---------------------------------------------------------------------------------
 ## My SQL Solutions 💻
 
-#### Part 1: Names with Occupation Initials
+#### Part 1 : Names with Occupation Initials
 
 ```SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' )  FROM Occupations ORDER by Name ASC ; ``` 
 
-#### Part 2: Count of Each Occupation
+#### Part 2 : Count of Each Occupation
 
 ``` SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.')  FROM Occupations  GROUP BY Occupation  ORDER BY COUNT(*), Occupation ; ``` 
 
