@@ -1,6 +1,6 @@
 ## HackerRank - Progress (sql)
 
-### 🗄️Problem Statement
+### #001 Problem Statement 🗄️
 Given an OCCUPATIONS table containing names and professions, generate two result sets:
 
 #### Part 1:  Names with Occupation Initials
@@ -9,7 +9,8 @@ Display all names alphabetically, followed by the first letter of their occupati
 #### Part 2:  Occupation Count
 Count the number of people in each occupation and display the results in ascending order of count. If counts are equal, sort occupations alphabetically.<br> Required format: There are a total of 2 doctors.
 
-## 💻 My SQL Solution
+---------------------------------------------------------------------------------
+## My SQL Solutions 💻
 
 #### Names with Occupation Initials
 
@@ -17,10 +18,11 @@ Count the number of people in each occupation and display the results in ascendi
 
 #### Count of Each Occupation
 
-``` SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.')  FROM Occupations  GROUP BY Occupation  ORDER BY COUNT(*), Occupation ; ```
+``` SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.')  FROM Occupations  GROUP BY Occupation  ORDER BY COUNT(*), Occupation ; ``` 
 
-
-SQL Concepts & Functions Used :- <br> SELECT – Retrieve data. <br> CONCAT() – Combine strings. <br> LEFT() – Extract the first character. <br> LOWER() – Convert text to lowercase. <br> COUNT() – Count records. <br> GROUP BY – Group occupations. <br> ORDER BY – Sort results.
+---------------------------------------------------------------------------------
+SQL Concepts & Functions Used :-
+SELECT – Retrieve data. <br> CONCAT() – Combine strings. <br> LEFT() – Extract the first character. <br> LOWER() – Convert text to lowercase. <br> COUNT() – Count records. <br> GROUP BY – Group occupations. <br> ORDER BY – Sort results.
 
 ### 📖Explanation
 
@@ -28,7 +30,8 @@ SQL Concepts & Functions Used :- <br> SELECT – Retrieve data. <br> CONCAT() �
 
 ##### Part 2: <br> COUNT(*) counts people in each occupation. <br> GROUP BY Occupation groups similar professions. <br> LOWER() converts occupation names to lowercase. <br> ORDER BY COUNT(*) ASC, Occupation ASC sorts by count and then alphabetically.
 
-## 📊Output
+## Output 📊 
 Aamina(D) <br> Ashley(P)  <br> Belvet(P)  <br> Britney(P)  <br> Christeen(S)  <br> Eve(A)  <br> Jane(S)  <br> Jennifer(A) <br> Samantha(A)  <br> There are a total of 3 doctors.  <br> There are a total of 4 actors.
-
+______________________________________________________________________________
+### #002 Problem Statement 🗄️
 
