@@ -22,6 +22,7 @@ Count the number of people in each occupation and display the results in ascendi
 
 ---------------------------------------------------------------------------------
 SQL Concepts & Functions Used :-
+
 SELECT – Retrieve data. <br> CONCAT() – Combine strings. <br> LEFT() – Extract the first character. <br> LOWER() – Convert text to lowercase. <br> COUNT() – Count records. <br> GROUP BY – Group occupations. <br> ORDER BY – Sort results.
 
 ### 📖Explanation
