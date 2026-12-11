@@ -29,16 +29,6 @@ SQL Concepts & Functions Used :- <br> SELECT – Retrieve data. <br> CONCAT() �
 ##### Part 2: <br> COUNT(*) counts people in each occupation. <br> GROUP BY Occupation groups similar professions. <br> LOWER() converts occupation names to lowercase. <br> ORDER BY COUNT(*) ASC, Occupation ASC sorts by count and then alphabetically.
 
 ## 📊Output
-Aamina(D) 
-Ashley(P) 
-Belvet(P) 
-Britney(P) 
-Christeen(S) 
-Eve(A) 
-Jane(S) 
-Jennifer(A) 
-Samantha(A) 
-There are a total of 3 doctors. 
-There are a total of 4 actors.
+Aamina(D) <br> Ashley(P)  <br> Belvet(P)  <br> Britney(P)  <br> Christeen(S)  <br> Eve(A)  <br> Jane(S)  <br> Jennifer(A) <br> Samantha(A)  <br> There are a total of 3 doctors.  <br> There are a total of 4 actors.
 
 
