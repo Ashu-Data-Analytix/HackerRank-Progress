@@ -12,11 +12,11 @@ Count the number of people in each occupation and display the results in ascendi
 ---------------------------------------------------------------------------------
 ## My SQL Solutions 💻
 
-#### Names with Occupation Initials
+#### Part 1: Names with Occupation Initials
 
 ```SELECT CONCAT(Name ,'(', LEFT(Occupation, 1),')' )  FROM Occupations ORDER by Name ASC ; ``` 
 
-#### Count of Each Occupation
+#### Part 2: Count of Each Occupation
 
 ``` SELECT CONCAT('There are a total of ', COUNT(*),' ', LOWER(Occupation),'s.')  FROM Occupations  GROUP BY Occupation  ORDER BY COUNT(*), Occupation ; ``` 
 
